@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>Manage My Subscriptions</h1>
+
+<h2>Journalists</h2>
+
+<ul>
+    {% for sub in subscriptions %}
+        {% if sub.journalist %}
+            <li>
+                {{ sub.journalist.user.username }}
+
+                <!-- Unsubscribe -->
+                <form method="post" action="{% url 'unsubscribe_journalist' sub.journalist.id %}" style="display:inline;">
+                    {% csrf_token %}
+                    <button type="submit">Unsubscribe</button>
+                </form>
+            </li><br>
+        {% endif %}
+    {% empty %}
+        <li>No journalist subscriptions</li>
+    {% endfor %}
+</ul>
+
+<hr>
+
+<h2>Publishers</h2>
+
+<ul>
+    {% for sub in subscriptions %}
+        {% if sub.publisher %}
+            <li>
+                {{ sub.publisher.name }}
+
+                <!-- Unsubscribe -->
+                <form method="post" action="{% url 'unsubscribe_publisher' sub.publisher.id %}" style="display:inline;">
+                    {% csrf_token %}
+                    <button type="submit">Unsubscribe</button>
+                </form>
+            </li><br>
+        {% endif %}
+    {% empty %}
+        <li>No publisher subscriptions</li>
+    {% endfor %}
+</ul><br>
+
+<a href="/" style="text-decoration:none;">
+        <button type="button">Back Home</button>
+    </a>
+
+{% endblock %}

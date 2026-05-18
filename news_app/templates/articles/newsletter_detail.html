@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>{{ newsletter.title }}</h1>
+
+<p>{{ newsletter.description }}</p>
+
+<p>
+    <strong>Created By:</strong>
+    {{ newsletter.author.user.username }}
+</p>
+
+<hr>
+
+<h2>Articles</h2>
+
+{% for article in newsletter.articles.all %}
+
+    <div class="card">
+
+        <h2 style="margin-bottom: 4px;">{{ article.title }}</h2>
+
+        <p style="margin-top: 0; font-size: 12px; color: grey;">
+            Created: {{ article.created_at }}
+        </p>
+
+        <p>{{ article.content }}</p>
+
+        <small>
+            Publisher:
+            {% if article.publisher %}
+                {{ article.publisher.name }}
+            {% else %}
+                Independent Journalist Article
+            {% endif %}
+        </small>
+
+        <br>
+
+        <small>
+            Author:
+            {{ article.author.user.username }}
+        </small>
+
+    </div>
+
+{% empty %}
+    <p>No articles in this newsletter.</p>
+
+{% endfor %}
+
+<a href="/" style="text-decoration:none;">
+        <button type="button">Back Home</button>
+    </a>
+
+{% endblock %}

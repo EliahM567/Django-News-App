@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Create Article</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <input type="text" name="title" placeholder="Title" required><br><br>
+
+    <textarea name="content" placeholder="Content" required></textarea><br><br>
+
+    <!-- Select Publisher -->
+     <label>Publisher (optional)</label>
+    <select name="publisher">
+        <option value="">None</option>
+
+        {% for publisher in publishers %}
+            <option value="{{ publisher.id }}">
+                {{ publisher.name }}
+            </option>
+        {% endfor %}
+    </select>
+
+    <br><br><br>
+
+    <button type="submit">Publish</button>
+</form>
+
+<br>
+
+<a href="/" style="text-decoration:none;">
+        <button type="button">Back Home</button>
+    </a>
+
+{% endblock %}

@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>All Articles</h1>
+
+{% for article in articles %}
+
+    <div class="card">
+
+        <h2 style="margin-bottom:4px;">
+            {{ article.title }}
+        </h2>
+
+        <p style="margin-top:0; font-size:12px; color:grey;">
+            Created: {{ article.created_at|date:"d M Y H:i" }}
+        </p>
+
+        <p>{{ article.content|truncatewords:30 }}</p>
+
+        <small>
+            Publisher:
+            {% if article.publisher %}
+                {{ article.publisher.name }}
+            {% else %}
+                Independent Journalist Article
+            {% endif %}
+        </small>
+
+        <br>
+
+        <small>
+            Author:
+            {{ article.author.user.username }}
+        </small>
+
+        <br><br>
+
+        <small>
+            Status:
+            {% if article.approved %}
+                Approved
+            {% else %}
+                Pending Approval
+            {% endif %}
+        </small>
+
+        <br><br>
+
+        <div style="display:flex; gap:10px; align-items:center;">
+
+            <!-- Edit -->
+            <form
+                action="{% url 'edit_article' article.id %}"
+                method="get"
+            >
+                <button type="submit">Edit</button>
+            </form>
+
+            <!-- Delete -->
+            <form
+                action="{% url 'delete_article' article.id %}"
+                method="post"
+            >
+                {% csrf_token %}
+                <button type="submit">Delete</button>
+            </form>
+
+        </div>
+
+    </div>
+
+{% empty %}
+
+    <p>No articles found.</p>
+
+{% endfor %}
+
+<a href="/" style="text-decoration:none;">
+        <button type="button">Back Home</button>
+    </a>
+
+{% endblock %}

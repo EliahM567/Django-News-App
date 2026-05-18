@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Create Newsletter</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <label>Title</label><br>
+    <input type="text" name="title" required><br><br>
+
+    <label>Description</label><br>
+    <textarea name="description"></textarea><br><br>
+
+    <label>Select Articles</label><br>
+
+    {% for article in articles %}
+        <input type="checkbox" name="articles" value="{{ article.id }}">
+        {{ article.title }}<br>
+    {% endfor %}
+
+    <br><br>
+
+    <button type="submit">Create Newsletter</button>
+</form>
+
+<br>
+
+<a href="/" style="text-decoration:none;">
+        <button type="button">Back Home</button>
+    </a>
+
+{% endblock %}

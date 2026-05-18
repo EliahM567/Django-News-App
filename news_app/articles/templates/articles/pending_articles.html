@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Pending Articles</h2>
+
+{% for article in articles %}
+    <div class="card">
+        <!-- Title -->
+        <h3>{{ article.title }}</h3>
+
+        <p style="margin-top:0; font-size:12px; color:grey;">
+            Created: {{ article.created_at|date:"d M Y H:i" }}
+        </p>
+
+        <p>{{ article.content|truncatewords:30 }}</p>
+
+        <small>
+            Publisher:
+            {% if article.publisher %}
+                {{ article.publisher.name }}
+            {% else %}
+                Independent Journalist Article
+            {% endif %}
+        </small>
+
+        <br>
+
+        <small>
+            Author:
+            {{ article.author.user.username }}
+        </small>
+
+        <br><br>
+
+        <small>
+            Status:
+            {% if article.approved %}
+                Approved
+            {% else %}
+                Pending Approval
+            {% endif %}
+        </small><br><br>
+
+        <form action="{% url 'approve_article' article.id %}" method="post" style="display:inline;">
+            {% csrf_token %}
+            <button type="submit">Approve</button>
+        </form>
+
+    </div>
+{% empty %}
+    <p>No pending articles.</p>
+{% endfor %}
+
+<a href="/" style="text-decoration:none;">
+        <button type="button">Back Home</button>
+    </a>
+
+{% endblock %}

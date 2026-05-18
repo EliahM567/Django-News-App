@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="card">
+
+    <h1>{{ article.title }}</h1>
+
+    <p class="muted">
+        Created: {{ article.created_at }}
+    </p>
+
+    <br>
+
+    <p style="line-height: 1.8;">
+        {{ article.content }}
+    </p>
+
+    <br>
+
+    <small>
+        Publisher:
+        {% if article.publisher %}
+            {{ article.publisher.name }}
+        {% else %}
+            Independent Journalist Article
+        {% endif %}
+    </small>
+
+    <br>
+
+    <small>
+        Author:
+        {{ article.author.user.username }}
+    </small>
+
+</div>
+
+<br>
+
+<a href="/" style="text-decoration:none;">
+        <button type="button">Back Home</button>
+    </a>
+
+{% endblock %}

@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Edit Newsletter</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <label>Title</label><br>
+    <input
+        type="text"
+        name="title"
+        value="{{ newsletter.title }}"
+        required
+    ><br><br>
+
+    <label>Description</label><br>
+    <textarea name="description">{{ newsletter.description }}</textarea>
+    <br><br>
+
+    <label>Articles</label><br>
+
+    {% for article in articles %}
+
+        <input
+            type="checkbox"
+            name="articles"
+            value="{{ article.id }}"
+
+            {% if article in newsletter.articles.all %}
+                checked
+            {% endif %}
+        >
+
+        {{ article.title }}
+
+        <br>
+
+    {% endfor %}
+
+    <br>
+
+    <button type="submit">Save Changes</button>
+
+</form>
+
+{% endblock %}

@@ -1,0 +1,262 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<!-- User Info -->
+{% if user.is_authenticated %}
+    <div class="user-panel">
+        <h3>Welcome, {{ user.username }}</h3>
+        <p><strong>Role:</strong> {{ user.role|title }}</p>
+
+        <!-- Reader Actions -->
+        {% if user.is_authenticated and user.role == "reader" %}
+
+            <form action="{% url 'my_subscriptions' %}" method="get" style="display:inline;">
+                <button type="submit">Manage Subscriptions</button>
+            </form>
+
+        {% endif %}
+
+        <!-- Journalist Actions -->
+        {% if user.role == "journalist" %}
+
+            <!-- View Own Articles -->
+            <form action="{% url 'my_articles' %}" method="get" style="display:inline;">
+                <button type="submit">My Articles (Edit/Delete)</button>
+            </form>
+
+            <!-- Create Articles -->
+            <form action="/articles/create/" method="get" style="display:inline;">
+                <button type="submit">Create Article</button>
+            </form>
+
+            <!-- View Own Newsletters -->
+            <form action="{% url 'my_newsletters' %}" method="get" style="display:inline;">
+                <button type="submit">My Newsletters (Edit/Delete)</button>
+            </form>
+
+            <!-- Create Newsletters -->
+            <form action="/articles/newsletters/create/" method="get" style="display:inline;">
+                <button type="submit">Create Newsletter</button>
+            </form>
+
+        {% endif %}
+
+        <!-- Editor Actions -->
+        {% if user.role == "editor" %}
+
+            <!-- Approve Articles -->
+            <form action="/articles/pending/" method="get" style="display:inline;">
+                <button type="submit">Approve Articles</button>
+            </form>
+
+            <!-- View All Articles and Edit/Delete them-->
+            <form action="{% url 'all_articles' %}" method="get" style="display:inline;">
+                <button type="submit">All Articles (Edit/Delete)</button>
+            </form>
+
+            <!-- View All Newsletters and Edit/Delete them -->
+            <form action="{% url 'all_newsletters' %}" method="get" style="display:inline;">
+                <button type="submit">All Newsletters (Edit/Delete)</button>
+            </form>
+
+        {% endif %}
+
+    </div>
+
+{% endif %}
+
+
+<h1>Latest News</h1>
+
+
+<!-- Search Bar -->
+<form method="get" class="search-bar">
+
+    <!-- Search Input -->
+    <input
+        type="text"
+        name="q"
+        placeholder="Search articles, journalists, publishers..."
+        value="{{ query|default:'' }}"
+    >
+
+    <!-- Preserve The Current Filter -->
+    <input type="hidden" name="filter" value="{{ current_filter }}">
+
+    <!-- Search Button -->
+    <button type="submit">Search</button>
+
+    <!-- Clear Search -->
+    {% if query %}
+        <a href="?filter={{ current_filter }}" style="text-decoration:none;">
+            <button type="button" class="secondary">Clear</button>
+        </a>
+    {% endif %}
+
+</form>
+
+<div class="filter-bar">
+
+    <!-- All News -->
+    <form method="get">
+        <input type="hidden" name="filter" value="all">
+        <button type="submit">
+            All News
+        </button>
+    </form>
+
+    <!-- My Subscriptions -->
+    {% if user.is_authenticated and user.role == "reader" %}
+        <form method="get">
+            <input type="hidden" name="filter" value="subscriptions">
+            <button type="submit">
+                My Subscriptions
+            </button>
+        </form>
+    {% endif %}
+
+    <!-- Newsletters -->
+    <form method="get">
+        <input type="hidden" name="filter" value="newsletters">
+        <button type="submit">
+            Newsletters
+        </button>
+    </form>
+
+    <!-- Independent Journalists -->
+    <form method="get">
+        <input type="hidden" name="filter" value="independent">
+        <button type="submit">
+            Independent Journalists
+        </button>
+    </form>
+
+</div>
+
+<!-- Current Feed Indicator -->
+{% if current_filter == "all" %}
+    <h2>Viewing: All News</h2>
+
+{% elif current_filter == "subscriptions" %}
+    <h2>Viewing: My Subscription Feed</h2>
+
+{% elif current_filter == "newsletters" %}
+    <h2>Viewing: Newsletter Articles</h2>
+
+{% elif current_filter == "independent" %}
+    <h2>Viewing: Independent Journalists</h2>
+
+{% endif %}
+
+
+<!-- NEWSLETTER VIEW -->
+{% if current_filter == "newsletters" %}
+
+    {% for newsletter in newsletters %}
+
+        <div class="card">
+
+            <h2 style="margin-bottom: 4px;">{{ newsletter.title }}</h2>
+
+            <p style="margin-top: 0; font-size: 12px; color: grey;">
+                Created: {{ newsletter.created_at }}
+            </p>
+
+            <p>{{ newsletter.description }}</p>
+
+            <small>
+                Created By:
+                {{ newsletter.author.user.username }}
+            </small>
+
+            <br><br>
+
+            <form action="{% url 'newsletter_detail' newsletter.id %}" method="get">
+                <button type="submit">
+                    View Newsletter
+                </button>
+            </form>
+
+        </div>
+
+    {% empty %}
+        <p>No newsletters available.</p>
+    {% endfor %}
+
+{% else %}
+
+
+{% for article in articles %}
+    <div class="card">
+
+        <h2 style="margin-bottom: 4px;">{{ article.title }}</h2>
+
+        <p style="margin-top: 0; font-size: 12px; color: grey;">
+            Created: {{ article.created_at }}
+        </p>
+
+        <p>{{ article.content|truncatewords:30 }}</p>
+
+        
+
+        <form action="{% url 'article_detail' article.id %}" method="get">
+            <button type="submit">
+                Read Full Article
+            </button>
+        </form>
+
+        <br><br>
+
+        <small>
+            Publisher:
+            {% if article.publisher %}
+                {{ article.publisher.name }}
+            {% else %}
+                Independent Journalist Article
+            {% endif %}
+        </small><br>
+
+        <small>
+            Author: {{ article.author.user.username }}
+        </small>
+
+        <br><br>
+
+        <!-- Subscribe Buttons -->
+        <!-- Subscribe to Publisher -->
+        {% if user.is_authenticated and user.role == "reader" and article.publisher %}
+            {% if article.publisher.id not in subscribed_publishers %}
+                <form action="{% url 'subscribe_publisher' article.publisher.id %}" method="post" style="display:inline;">
+                    {% csrf_token %}
+                    <button type="submit">Subscribe to Publisher</button>
+                </form>
+            {% else %}
+                <small>✔ Subscribed to Publisher</small>
+            {% endif %}
+        {% endif %}
+
+        <br><br>
+
+        <!-- Subscribe to Journalist -->
+        {% if user.is_authenticated and user.role == "reader" and article.author %}
+            {% if article.author.id not in subscribed_journalists %}
+                <form action="{% url 'subscribe_journalist' article.author.id %}" method="post" style="display:inline;">
+                    {% csrf_token %}
+                    <button type="submit">Subscribe to Journalist</button>
+                </form>
+            {% else %}
+                <small>✔ Subscribed to Journalist</small>
+            {% endif %}
+        {% endif %}
+
+        <br><br>
+
+    </div>
+{% empty %}
+    <p>No articles available.</p>
+{% endfor %}
+
+{% endif %}
+
+{% endblock %}

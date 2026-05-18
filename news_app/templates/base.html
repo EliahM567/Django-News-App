@@ -1,0 +1,97 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+
+    <title>News App</title>
+</head>
+<body>
+
+<nav class="navbar">
+
+    <!-- Left -->
+    <div class="nav-left">
+
+        <form action="/" method="get" style="display:inline;">
+            <button type="submit">Home</button>
+        </form>
+
+        {% if user.is_authenticated %}
+
+            {% if user.role == "editor" or user.role == "journalist" %}
+                <form action="/publishers/" method="get" style="display:inline;">
+                    <button type="submit">Publishers</button>
+                </form>
+
+                <form action="/publishers/create/" method="get" style="display:inline;">
+                    <button type="submit">Create Publisher</button>
+                </form>
+            {% endif %}
+
+        {% endif %}
+
+    </div>
+
+
+    <!-- Center -->
+    <div class="nav-center">
+        <img src="{% static 'images/logo.png' %}" alt="Logo" class="logo">
+        <span class="site-name">News 365</span>
+    </div>
+
+
+    <!-- Right -->
+    <div class="nav-right">
+
+        {% if user.is_authenticated %}
+
+            <form method="post" action="/logout/" style="display:inline;">
+                {% csrf_token %}
+                <button type="submit">Logout</button>
+            </form>
+
+        {% else %}
+
+            <form action="/login/" method="get" style="display:inline;">
+                <button type="submit">Login</button>
+            </form>
+
+            <form action="/signup/" method="get" style="display:inline;">
+                <button type="submit">Sign Up</button>
+            </form>
+
+        {% endif %}
+
+    </div>
+
+</nav>
+
+<hr>
+
+{% if messages %}
+    {% for message in messages %}
+        <p style="color: red;">{{ message }}</p>
+    {% endfor %}
+{% endif %}
+
+<div class="page-container">
+    {% block content %}{% endblock %}
+</div>
+
+
+<footer class="site-footer">
+    <hr>
+    <p>
+        <b>Contact us:</b>
+        <br>
+        Email - queries@news365.com
+        <br>
+        Telephone - +27 567 866 9897
+    </p>
+    <p>© 2026 News 365. All rights reserved.</p>
+</footer>
+
+
+</body>
+</html>

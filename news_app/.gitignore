@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+newsenv/
+
+# Database
+db.sqlite3
+
+# VS Code
+.vscode/
+
+# Static cache
+staticfiles/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Publishers</h2>
+
+{% for publisher in publishers %}
+    <div style="border:1px solid #ccc; padding:10px; margin-bottom:10px;">
+        <h3>{{ publisher.name }}</h3>
+        <p>{{ publisher.description }}</p>
+    </div>
+{% empty %}
+    <p>No publishers found.</p>
+{% endfor %}
+
+{% endblock %}
