@@ -13,6 +13,9 @@ from subscriptions.models import Subscription
 # Subscribe to Journalists
 @login_required
 def subscribe_journalist(request, journalist_id):
+    '''
+        Allows reader to subscribe to journalists.
+    '''
 
     journalist = get_object_or_404(Journalist, id=journalist_id)
 
@@ -27,6 +30,9 @@ def subscribe_journalist(request, journalist_id):
 # Subscribe to Publishers
 @login_required
 def subscribe_publisher(request, publisher_id):
+    '''
+        Allows reader to subscribe to publisher.
+    '''
 
     publisher = get_object_or_404(Publisher, id=publisher_id)
 
@@ -41,6 +47,9 @@ def subscribe_publisher(request, publisher_id):
 # Manage Subscriptions
 @login_required
 def my_subscriptions(request):
+    '''
+    Allows users to view their subscriptions.
+    '''
 
     if request.user.role != "reader":
         raise PermissionDenied("Only readers can view subscriptions")
@@ -55,6 +64,9 @@ def my_subscriptions(request):
 # Unsubscribe
 @login_required
 def unsubscribe_journalist(request, journalist_id):
+    '''
+        Allows readers to unsubscribe from journalists.
+    '''
 
     if request.user.role != "reader":
         raise PermissionDenied()
@@ -69,6 +81,9 @@ def unsubscribe_journalist(request, journalist_id):
 
 @login_required
 def unsubscribe_publisher(request, publisher_id):
+    '''
+        Allows readers to unsubscribe from publishers.
+    '''
 
     if request.user.role != "reader":
         raise PermissionDenied()
