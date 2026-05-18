@@ -1,0 +1,590 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>news_app &mdash; Django News App 00.00.01 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=d7bb8d4d"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="api package" href="api.html" />
+    <link rel="prev" title="Django News App documentation" href="index.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            Django News App
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="current reference internal" href="#">news_app</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="api.html">api package</a></li>
+<li class="toctree-l2"><a class="reference internal" href="articles.html">articles package</a></li>
+<li class="toctree-l2"><a class="reference internal" href="manage.html">manage module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="news_app.html">news_app package</a></li>
+<li class="toctree-l2"><a class="reference internal" href="publications.html">publications package</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subscriptions.html">subscriptions package</a></li>
+<li class="toctree-l2"><a class="reference internal" href="users.html">users package</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Django News App</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">news_app</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/modules.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="news-app">
+<h1>news_app<a class="headerlink" href="#news-app" title="Link to this heading"></a></h1>
+<div class="toctree-wrapper compound">
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="api.html">api package</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="api.html#subpackages">Subpackages</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="api.migrations.html">api.migrations package</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.migrations.html#module-api.migrations">Module contents</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="api.html#submodules">Submodules</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api.html#module-api.admin">api.admin module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api.html#module-api.apps">api.apps module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.apps.ApiConfig"><code class="docutils literal notranslate"><span class="pre">ApiConfig</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.apps.ApiConfig.name"><code class="docutils literal notranslate"><span class="pre">ApiConfig.name</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="api.html#module-api.models">api.models module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api.html#module-api.permissions">api.permissions module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.permissions.IsEditor"><code class="docutils literal notranslate"><span class="pre">IsEditor</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.permissions.IsEditor.has_permission"><code class="docutils literal notranslate"><span class="pre">IsEditor.has_permission()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.permissions.IsJournalist"><code class="docutils literal notranslate"><span class="pre">IsJournalist</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.permissions.IsJournalist.has_permission"><code class="docutils literal notranslate"><span class="pre">IsJournalist.has_permission()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.permissions.IsReader"><code class="docutils literal notranslate"><span class="pre">IsReader</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.permissions.IsReader.has_permission"><code class="docutils literal notranslate"><span class="pre">IsReader.has_permission()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="api.html#module-api.serializers">api.serializers module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.serializers.ArticleSerializer"><code class="docutils literal notranslate"><span class="pre">ArticleSerializer</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.serializers.ArticleSerializer.Meta"><code class="docutils literal notranslate"><span class="pre">ArticleSerializer.Meta</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.serializers.JournalistSerializer"><code class="docutils literal notranslate"><span class="pre">JournalistSerializer</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.serializers.JournalistSerializer.Meta"><code class="docutils literal notranslate"><span class="pre">JournalistSerializer.Meta</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.serializers.NewsletterSerializer"><code class="docutils literal notranslate"><span class="pre">NewsletterSerializer</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.serializers.NewsletterSerializer.Meta"><code class="docutils literal notranslate"><span class="pre">NewsletterSerializer.Meta</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.serializers.PublisherSerializer"><code class="docutils literal notranslate"><span class="pre">PublisherSerializer</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.serializers.PublisherSerializer.Meta"><code class="docutils literal notranslate"><span class="pre">PublisherSerializer.Meta</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.serializers.SubscriptionSerializer"><code class="docutils literal notranslate"><span class="pre">SubscriptionSerializer</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.serializers.SubscriptionSerializer.Meta"><code class="docutils literal notranslate"><span class="pre">SubscriptionSerializer.Meta</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="api.html#module-api.tests">api.tests module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.tests.ArticleAccessTests"><code class="docutils literal notranslate"><span class="pre">ArticleAccessTests</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.tests.ArticleAccessTests.test_reader_only_sees_approved_articles"><code class="docutils literal notranslate"><span class="pre">ArticleAccessTests.test_reader_only_sees_approved_articles()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.tests.AuthenticationTests"><code class="docutils literal notranslate"><span class="pre">AuthenticationTests</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.tests.AuthenticationTests.test_reader_can_view_articles"><code class="docutils literal notranslate"><span class="pre">AuthenticationTests.test_reader_can_view_articles()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.tests.AuthenticationTests.test_unauthenticated_denied"><code class="docutils literal notranslate"><span class="pre">AuthenticationTests.test_unauthenticated_denied()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.tests.BaseAPITestCase"><code class="docutils literal notranslate"><span class="pre">BaseAPITestCase</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.tests.BaseAPITestCase.setUp"><code class="docutils literal notranslate"><span class="pre">BaseAPITestCase.setUp()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.tests.EditorTests"><code class="docutils literal notranslate"><span class="pre">EditorTests</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.tests.EditorTests.test_editor_can_approve_article"><code class="docutils literal notranslate"><span class="pre">EditorTests.test_editor_can_approve_article()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.tests.EditorTests.test_editor_can_delete_article"><code class="docutils literal notranslate"><span class="pre">EditorTests.test_editor_can_delete_article()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.tests.JournalistTests"><code class="docutils literal notranslate"><span class="pre">JournalistTests</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.tests.JournalistTests.test_journalist_can_create_article"><code class="docutils literal notranslate"><span class="pre">JournalistTests.test_journalist_can_create_article()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.tests.JournalistTests.test_non_journalist_cannot_create_article"><code class="docutils literal notranslate"><span class="pre">JournalistTests.test_non_journalist_cannot_create_article()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.tests.NewsletterContentTests"><code class="docutils literal notranslate"><span class="pre">NewsletterContentTests</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.tests.NewsletterContentTests.test_newsletter_contains_articles"><code class="docutils literal notranslate"><span class="pre">NewsletterContentTests.test_newsletter_contains_articles()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.tests.NewsletterTests"><code class="docutils literal notranslate"><span class="pre">NewsletterTests</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.tests.NewsletterTests.test_journalist_can_create_newsletter"><code class="docutils literal notranslate"><span class="pre">NewsletterTests.test_journalist_can_create_newsletter()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.tests.NewsletterTests.test_reader_cannot_create_newsletter"><code class="docutils literal notranslate"><span class="pre">NewsletterTests.test_reader_cannot_create_newsletter()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.tests.SignalTests"><code class="docutils literal notranslate"><span class="pre">SignalTests</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.tests.SignalTests.test_article_signal_triggers_notifications"><code class="docutils literal notranslate"><span class="pre">SignalTests.test_article_signal_triggers_notifications()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.tests.SubscriptionTests"><code class="docutils literal notranslate"><span class="pre">SubscriptionTests</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.tests.SubscriptionTests.setUp"><code class="docutils literal notranslate"><span class="pre">SubscriptionTests.setUp()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.tests.SubscriptionTests.test_reader_gets_subscribed_articles"><code class="docutils literal notranslate"><span class="pre">SubscriptionTests.test_reader_gets_subscribed_articles()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="api.html#module-api.urls">api.urls module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="api.html#module-api.views">api.views module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.views.ArticleViewSet"><code class="docutils literal notranslate"><span class="pre">ArticleViewSet</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.ArticleViewSet.approve"><code class="docutils literal notranslate"><span class="pre">ArticleViewSet.approve()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.ArticleViewSet.basename"><code class="docutils literal notranslate"><span class="pre">ArticleViewSet.basename</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.ArticleViewSet.description"><code class="docutils literal notranslate"><span class="pre">ArticleViewSet.description</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.ArticleViewSet.detail"><code class="docutils literal notranslate"><span class="pre">ArticleViewSet.detail</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.ArticleViewSet.get_queryset"><code class="docutils literal notranslate"><span class="pre">ArticleViewSet.get_queryset()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.ArticleViewSet.name"><code class="docutils literal notranslate"><span class="pre">ArticleViewSet.name</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.ArticleViewSet.perform_create"><code class="docutils literal notranslate"><span class="pre">ArticleViewSet.perform_create()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.ArticleViewSet.perform_destroy"><code class="docutils literal notranslate"><span class="pre">ArticleViewSet.perform_destroy()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.ArticleViewSet.perform_update"><code class="docutils literal notranslate"><span class="pre">ArticleViewSet.perform_update()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.ArticleViewSet.permission_classes"><code class="docutils literal notranslate"><span class="pre">ArticleViewSet.permission_classes</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.ArticleViewSet.queryset"><code class="docutils literal notranslate"><span class="pre">ArticleViewSet.queryset</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.ArticleViewSet.serializer_class"><code class="docutils literal notranslate"><span class="pre">ArticleViewSet.serializer_class</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.ArticleViewSet.suffix"><code class="docutils literal notranslate"><span class="pre">ArticleViewSet.suffix</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.views.JournalistViewSet"><code class="docutils literal notranslate"><span class="pre">JournalistViewSet</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.JournalistViewSet.basename"><code class="docutils literal notranslate"><span class="pre">JournalistViewSet.basename</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.JournalistViewSet.description"><code class="docutils literal notranslate"><span class="pre">JournalistViewSet.description</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.JournalistViewSet.detail"><code class="docutils literal notranslate"><span class="pre">JournalistViewSet.detail</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.JournalistViewSet.name"><code class="docutils literal notranslate"><span class="pre">JournalistViewSet.name</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.JournalistViewSet.permission_classes"><code class="docutils literal notranslate"><span class="pre">JournalistViewSet.permission_classes</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.JournalistViewSet.queryset"><code class="docutils literal notranslate"><span class="pre">JournalistViewSet.queryset</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.JournalistViewSet.serializer_class"><code class="docutils literal notranslate"><span class="pre">JournalistViewSet.serializer_class</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.JournalistViewSet.suffix"><code class="docutils literal notranslate"><span class="pre">JournalistViewSet.suffix</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.views.NewsletterViewSet"><code class="docutils literal notranslate"><span class="pre">NewsletterViewSet</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.NewsletterViewSet.basename"><code class="docutils literal notranslate"><span class="pre">NewsletterViewSet.basename</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.NewsletterViewSet.description"><code class="docutils literal notranslate"><span class="pre">NewsletterViewSet.description</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.NewsletterViewSet.detail"><code class="docutils literal notranslate"><span class="pre">NewsletterViewSet.detail</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.NewsletterViewSet.get_permissions"><code class="docutils literal notranslate"><span class="pre">NewsletterViewSet.get_permissions()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.NewsletterViewSet.name"><code class="docutils literal notranslate"><span class="pre">NewsletterViewSet.name</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.NewsletterViewSet.perform_create"><code class="docutils literal notranslate"><span class="pre">NewsletterViewSet.perform_create()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.NewsletterViewSet.perform_update"><code class="docutils literal notranslate"><span class="pre">NewsletterViewSet.perform_update()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.NewsletterViewSet.permission_classes"><code class="docutils literal notranslate"><span class="pre">NewsletterViewSet.permission_classes</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.NewsletterViewSet.queryset"><code class="docutils literal notranslate"><span class="pre">NewsletterViewSet.queryset</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.NewsletterViewSet.serializer_class"><code class="docutils literal notranslate"><span class="pre">NewsletterViewSet.serializer_class</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.NewsletterViewSet.suffix"><code class="docutils literal notranslate"><span class="pre">NewsletterViewSet.suffix</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.views.PublisherViewSet"><code class="docutils literal notranslate"><span class="pre">PublisherViewSet</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.PublisherViewSet.basename"><code class="docutils literal notranslate"><span class="pre">PublisherViewSet.basename</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.PublisherViewSet.description"><code class="docutils literal notranslate"><span class="pre">PublisherViewSet.description</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.PublisherViewSet.detail"><code class="docutils literal notranslate"><span class="pre">PublisherViewSet.detail</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.PublisherViewSet.name"><code class="docutils literal notranslate"><span class="pre">PublisherViewSet.name</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.PublisherViewSet.permission_classes"><code class="docutils literal notranslate"><span class="pre">PublisherViewSet.permission_classes</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.PublisherViewSet.queryset"><code class="docutils literal notranslate"><span class="pre">PublisherViewSet.queryset</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.PublisherViewSet.serializer_class"><code class="docutils literal notranslate"><span class="pre">PublisherViewSet.serializer_class</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.PublisherViewSet.suffix"><code class="docutils literal notranslate"><span class="pre">PublisherViewSet.suffix</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.views.SubscriptionViewSet"><code class="docutils literal notranslate"><span class="pre">SubscriptionViewSet</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.SubscriptionViewSet.basename"><code class="docutils literal notranslate"><span class="pre">SubscriptionViewSet.basename</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.SubscriptionViewSet.description"><code class="docutils literal notranslate"><span class="pre">SubscriptionViewSet.description</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.SubscriptionViewSet.detail"><code class="docutils literal notranslate"><span class="pre">SubscriptionViewSet.detail</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.SubscriptionViewSet.name"><code class="docutils literal notranslate"><span class="pre">SubscriptionViewSet.name</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.SubscriptionViewSet.permission_classes"><code class="docutils literal notranslate"><span class="pre">SubscriptionViewSet.permission_classes</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.SubscriptionViewSet.queryset"><code class="docutils literal notranslate"><span class="pre">SubscriptionViewSet.queryset</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.SubscriptionViewSet.serializer_class"><code class="docutils literal notranslate"><span class="pre">SubscriptionViewSet.serializer_class</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="api.html#api.views.SubscriptionViewSet.suffix"><code class="docutils literal notranslate"><span class="pre">SubscriptionViewSet.suffix</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="api.html#api.views.subscribed_articles"><code class="docutils literal notranslate"><span class="pre">subscribed_articles()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="api.html#module-api">Module contents</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="articles.html">articles package</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="articles.html#subpackages">Subpackages</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="articles.migrations.html">articles.migrations package</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="articles.migrations.html#submodules">Submodules</a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.migrations.html#module-articles.migrations.0001_initial">articles.migrations.0001_initial module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.migrations.html#module-articles.migrations.0002_initial">articles.migrations.0002_initial module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.migrations.html#module-articles.migrations.0003_initial">articles.migrations.0003_initial module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.migrations.html#module-articles.migrations">Module contents</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="articles.html#submodules">Submodules</a></li>
+<li class="toctree-l2"><a class="reference internal" href="articles.html#module-articles.admin">articles.admin module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="articles.html#module-articles.apps">articles.apps module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.apps.ArticlesConfig"><code class="docutils literal notranslate"><span class="pre">ArticlesConfig</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.apps.ArticlesConfig.default_auto_field"><code class="docutils literal notranslate"><span class="pre">ArticlesConfig.default_auto_field</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.apps.ArticlesConfig.name"><code class="docutils literal notranslate"><span class="pre">ArticlesConfig.name</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.apps.ArticlesConfig.ready"><code class="docutils literal notranslate"><span class="pre">ArticlesConfig.ready()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="articles.html#module-articles.models">articles.models module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.models.Article"><code class="docutils literal notranslate"><span class="pre">Article</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.DoesNotExist"><code class="docutils literal notranslate"><span class="pre">Article.DoesNotExist</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.MultipleObjectsReturned"><code class="docutils literal notranslate"><span class="pre">Article.MultipleObjectsReturned</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.NotUpdated"><code class="docutils literal notranslate"><span class="pre">Article.NotUpdated</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.approved"><code class="docutils literal notranslate"><span class="pre">Article.approved</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.author"><code class="docutils literal notranslate"><span class="pre">Article.author</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.author_id"><code class="docutils literal notranslate"><span class="pre">Article.author_id</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.clean"><code class="docutils literal notranslate"><span class="pre">Article.clean()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.content"><code class="docutils literal notranslate"><span class="pre">Article.content</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.created_at"><code class="docutils literal notranslate"><span class="pre">Article.created_at</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.get_next_by_created_at"><code class="docutils literal notranslate"><span class="pre">Article.get_next_by_created_at()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.get_previous_by_created_at"><code class="docutils literal notranslate"><span class="pre">Article.get_previous_by_created_at()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.id"><code class="docutils literal notranslate"><span class="pre">Article.id</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.newsletter_set"><code class="docutils literal notranslate"><span class="pre">Article.newsletter_set</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.objects"><code class="docutils literal notranslate"><span class="pre">Article.objects</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.publisher"><code class="docutils literal notranslate"><span class="pre">Article.publisher</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.publisher_id"><code class="docutils literal notranslate"><span class="pre">Article.publisher_id</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.save"><code class="docutils literal notranslate"><span class="pre">Article.save()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Article.title"><code class="docutils literal notranslate"><span class="pre">Article.title</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.models.Journalist"><code class="docutils literal notranslate"><span class="pre">Journalist</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Journalist.DoesNotExist"><code class="docutils literal notranslate"><span class="pre">Journalist.DoesNotExist</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Journalist.MultipleObjectsReturned"><code class="docutils literal notranslate"><span class="pre">Journalist.MultipleObjectsReturned</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Journalist.NotUpdated"><code class="docutils literal notranslate"><span class="pre">Journalist.NotUpdated</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Journalist.article_set"><code class="docutils literal notranslate"><span class="pre">Journalist.article_set</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Journalist.id"><code class="docutils literal notranslate"><span class="pre">Journalist.id</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Journalist.newsletter_set"><code class="docutils literal notranslate"><span class="pre">Journalist.newsletter_set</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Journalist.objects"><code class="docutils literal notranslate"><span class="pre">Journalist.objects</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Journalist.subscribers"><code class="docutils literal notranslate"><span class="pre">Journalist.subscribers</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Journalist.subscription_set"><code class="docutils literal notranslate"><span class="pre">Journalist.subscription_set</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Journalist.user"><code class="docutils literal notranslate"><span class="pre">Journalist.user</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Journalist.user_id"><code class="docutils literal notranslate"><span class="pre">Journalist.user_id</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.models.Newsletter"><code class="docutils literal notranslate"><span class="pre">Newsletter</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Newsletter.DoesNotExist"><code class="docutils literal notranslate"><span class="pre">Newsletter.DoesNotExist</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Newsletter.MultipleObjectsReturned"><code class="docutils literal notranslate"><span class="pre">Newsletter.MultipleObjectsReturned</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Newsletter.NotUpdated"><code class="docutils literal notranslate"><span class="pre">Newsletter.NotUpdated</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Newsletter.articles"><code class="docutils literal notranslate"><span class="pre">Newsletter.articles</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Newsletter.author"><code class="docutils literal notranslate"><span class="pre">Newsletter.author</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Newsletter.author_id"><code class="docutils literal notranslate"><span class="pre">Newsletter.author_id</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Newsletter.created_at"><code class="docutils literal notranslate"><span class="pre">Newsletter.created_at</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Newsletter.description"><code class="docutils literal notranslate"><span class="pre">Newsletter.description</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Newsletter.get_next_by_created_at"><code class="docutils literal notranslate"><span class="pre">Newsletter.get_next_by_created_at()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Newsletter.get_previous_by_created_at"><code class="docutils literal notranslate"><span class="pre">Newsletter.get_previous_by_created_at()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Newsletter.id"><code class="docutils literal notranslate"><span class="pre">Newsletter.id</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Newsletter.objects"><code class="docutils literal notranslate"><span class="pre">Newsletter.objects</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="articles.html#articles.models.Newsletter.title"><code class="docutils literal notranslate"><span class="pre">Newsletter.title</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="articles.html#module-articles.signals">articles.signals module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.signals.send_article_notification"><code class="docutils literal notranslate"><span class="pre">send_article_notification()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="articles.html#module-articles.tests">articles.tests module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="articles.html#module-articles.urls">articles.urls module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="articles.html#module-articles.utils">articles.utils module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.utils.post_to_x"><code class="docutils literal notranslate"><span class="pre">post_to_x()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="articles.html#module-articles.views">articles.views module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.views.all_articles"><code class="docutils literal notranslate"><span class="pre">all_articles()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.views.all_newsletters"><code class="docutils literal notranslate"><span class="pre">all_newsletters()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.views.approve_article"><code class="docutils literal notranslate"><span class="pre">approve_article()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.views.article_detail"><code class="docutils literal notranslate"><span class="pre">article_detail()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.views.create_article"><code class="docutils literal notranslate"><span class="pre">create_article()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.views.create_newsletter"><code class="docutils literal notranslate"><span class="pre">create_newsletter()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.views.delete_article"><code class="docutils literal notranslate"><span class="pre">delete_article()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.views.delete_newsletter"><code class="docutils literal notranslate"><span class="pre">delete_newsletter()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.views.edit_article"><code class="docutils literal notranslate"><span class="pre">edit_article()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.views.edit_newsletter"><code class="docutils literal notranslate"><span class="pre">edit_newsletter()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.views.home"><code class="docutils literal notranslate"><span class="pre">home()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.views.is_editor"><code class="docutils literal notranslate"><span class="pre">is_editor()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.views.is_journalist"><code class="docutils literal notranslate"><span class="pre">is_journalist()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.views.my_articles"><code class="docutils literal notranslate"><span class="pre">my_articles()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.views.my_newsletters"><code class="docutils literal notranslate"><span class="pre">my_newsletters()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.views.newsletter_detail"><code class="docutils literal notranslate"><span class="pre">newsletter_detail()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="articles.html#articles.views.pending_articles"><code class="docutils literal notranslate"><span class="pre">pending_articles()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="articles.html#module-articles">Module contents</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="manage.html">manage module</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="manage.html#manage.main"><code class="docutils literal notranslate"><span class="pre">main()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="news_app.html">news_app package</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="news_app.html#submodules">Submodules</a></li>
+<li class="toctree-l2"><a class="reference internal" href="news_app.html#module-news_app.asgi">news_app.asgi module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="news_app.html#module-news_app.settings">news_app.settings module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="news_app.html#module-news_app.urls">news_app.urls module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="news_app.html#news_app.urls.root_redirect"><code class="docutils literal notranslate"><span class="pre">root_redirect()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="news_app.html#module-news_app.wsgi">news_app.wsgi module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="news_app.html#module-news_app">Module contents</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="publications.html">publications package</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="publications.html#subpackages">Subpackages</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="publications.migrations.html">publications.migrations package</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="publications.migrations.html#submodules">Submodules</a></li>
+<li class="toctree-l4"><a class="reference internal" href="publications.migrations.html#module-publications.migrations.0001_initial">publications.migrations.0001_initial module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="publications.migrations.html#module-publications.migrations.0002_initial">publications.migrations.0002_initial module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="publications.migrations.html#module-publications.migrations">Module contents</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="publications.html#submodules">Submodules</a></li>
+<li class="toctree-l2"><a class="reference internal" href="publications.html#module-publications.admin">publications.admin module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="publications.html#module-publications.apps">publications.apps module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="publications.html#publications.apps.PublicationsConfig"><code class="docutils literal notranslate"><span class="pre">PublicationsConfig</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="publications.html#publications.apps.PublicationsConfig.name"><code class="docutils literal notranslate"><span class="pre">PublicationsConfig.name</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="publications.html#module-publications.models">publications.models module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="publications.html#publications.models.Publisher"><code class="docutils literal notranslate"><span class="pre">Publisher</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="publications.html#publications.models.Publisher.DoesNotExist"><code class="docutils literal notranslate"><span class="pre">Publisher.DoesNotExist</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="publications.html#publications.models.Publisher.MultipleObjectsReturned"><code class="docutils literal notranslate"><span class="pre">Publisher.MultipleObjectsReturned</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="publications.html#publications.models.Publisher.NotUpdated"><code class="docutils literal notranslate"><span class="pre">Publisher.NotUpdated</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="publications.html#publications.models.Publisher.article_set"><code class="docutils literal notranslate"><span class="pre">Publisher.article_set</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="publications.html#publications.models.Publisher.description"><code class="docutils literal notranslate"><span class="pre">Publisher.description</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="publications.html#publications.models.Publisher.editors"><code class="docutils literal notranslate"><span class="pre">Publisher.editors</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="publications.html#publications.models.Publisher.id"><code class="docutils literal notranslate"><span class="pre">Publisher.id</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="publications.html#publications.models.Publisher.journalists"><code class="docutils literal notranslate"><span class="pre">Publisher.journalists</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="publications.html#publications.models.Publisher.name"><code class="docutils literal notranslate"><span class="pre">Publisher.name</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="publications.html#publications.models.Publisher.objects"><code class="docutils literal notranslate"><span class="pre">Publisher.objects</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="publications.html#publications.models.Publisher.subscription_set"><code class="docutils literal notranslate"><span class="pre">Publisher.subscription_set</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="publications.html#publications.models.Publisher.user_set"><code class="docutils literal notranslate"><span class="pre">Publisher.user_set</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="publications.html#module-publications.tests">publications.tests module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="publications.html#module-publications.urls">publications.urls module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="publications.html#module-publications.views">publications.views module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="publications.html#publications.views.create_publisher"><code class="docutils literal notranslate"><span class="pre">create_publisher()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="publications.html#publications.views.publishers_list"><code class="docutils literal notranslate"><span class="pre">publishers_list()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="publications.html#module-publications">Module contents</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="subscriptions.html">subscriptions package</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="subscriptions.html#subpackages">Subpackages</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="subscriptions.migrations.html">subscriptions.migrations package</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.migrations.html#submodules">Submodules</a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.migrations.html#module-subscriptions.migrations.0001_initial">subscriptions.migrations.0001_initial module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.migrations.html#module-subscriptions.migrations.0002_initial">subscriptions.migrations.0002_initial module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.migrations.html#module-subscriptions.migrations">Module contents</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="subscriptions.html#submodules">Submodules</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subscriptions.html#module-subscriptions.admin">subscriptions.admin module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subscriptions.html#module-subscriptions.apps">subscriptions.apps module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="subscriptions.html#subscriptions.apps.SubscriptionsConfig"><code class="docutils literal notranslate"><span class="pre">SubscriptionsConfig</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.html#subscriptions.apps.SubscriptionsConfig.name"><code class="docutils literal notranslate"><span class="pre">SubscriptionsConfig.name</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="subscriptions.html#module-subscriptions.models">subscriptions.models module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="subscriptions.html#subscriptions.models.Subscription"><code class="docutils literal notranslate"><span class="pre">Subscription</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.html#subscriptions.models.Subscription.DoesNotExist"><code class="docutils literal notranslate"><span class="pre">Subscription.DoesNotExist</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.html#subscriptions.models.Subscription.MultipleObjectsReturned"><code class="docutils literal notranslate"><span class="pre">Subscription.MultipleObjectsReturned</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.html#subscriptions.models.Subscription.NotUpdated"><code class="docutils literal notranslate"><span class="pre">Subscription.NotUpdated</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.html#subscriptions.models.Subscription.clean"><code class="docutils literal notranslate"><span class="pre">Subscription.clean()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.html#subscriptions.models.Subscription.created_at"><code class="docutils literal notranslate"><span class="pre">Subscription.created_at</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.html#subscriptions.models.Subscription.get_next_by_created_at"><code class="docutils literal notranslate"><span class="pre">Subscription.get_next_by_created_at()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.html#subscriptions.models.Subscription.get_previous_by_created_at"><code class="docutils literal notranslate"><span class="pre">Subscription.get_previous_by_created_at()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.html#subscriptions.models.Subscription.id"><code class="docutils literal notranslate"><span class="pre">Subscription.id</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.html#subscriptions.models.Subscription.journalist"><code class="docutils literal notranslate"><span class="pre">Subscription.journalist</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.html#subscriptions.models.Subscription.journalist_id"><code class="docutils literal notranslate"><span class="pre">Subscription.journalist_id</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.html#subscriptions.models.Subscription.objects"><code class="docutils literal notranslate"><span class="pre">Subscription.objects</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.html#subscriptions.models.Subscription.publisher"><code class="docutils literal notranslate"><span class="pre">Subscription.publisher</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.html#subscriptions.models.Subscription.publisher_id"><code class="docutils literal notranslate"><span class="pre">Subscription.publisher_id</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.html#subscriptions.models.Subscription.save"><code class="docutils literal notranslate"><span class="pre">Subscription.save()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.html#subscriptions.models.Subscription.user"><code class="docutils literal notranslate"><span class="pre">Subscription.user</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="subscriptions.html#subscriptions.models.Subscription.user_id"><code class="docutils literal notranslate"><span class="pre">Subscription.user_id</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="subscriptions.html#module-subscriptions.tests">subscriptions.tests module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subscriptions.html#module-subscriptions.urls">subscriptions.urls module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="subscriptions.html#module-subscriptions.views">subscriptions.views module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="subscriptions.html#subscriptions.views.my_subscriptions"><code class="docutils literal notranslate"><span class="pre">my_subscriptions()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="subscriptions.html#subscriptions.views.subscribe_journalist"><code class="docutils literal notranslate"><span class="pre">subscribe_journalist()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="subscriptions.html#subscriptions.views.subscribe_publisher"><code class="docutils literal notranslate"><span class="pre">subscribe_publisher()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="subscriptions.html#subscriptions.views.unsubscribe_journalist"><code class="docutils literal notranslate"><span class="pre">unsubscribe_journalist()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="subscriptions.html#subscriptions.views.unsubscribe_publisher"><code class="docutils literal notranslate"><span class="pre">unsubscribe_publisher()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="subscriptions.html#module-subscriptions">Module contents</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="users.html">users package</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="users.html#subpackages">Subpackages</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="users.migrations.html">users.migrations package</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="users.migrations.html#submodules">Submodules</a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.migrations.html#module-users.migrations.0001_initial">users.migrations.0001_initial module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.migrations.html#module-users.migrations">Module contents</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="users.html#submodules">Submodules</a></li>
+<li class="toctree-l2"><a class="reference internal" href="users.html#module-users.admin">users.admin module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="users.html#module-users.apps">users.apps module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="users.html#users.apps.UsersConfig"><code class="docutils literal notranslate"><span class="pre">UsersConfig</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.apps.UsersConfig.default_auto_field"><code class="docutils literal notranslate"><span class="pre">UsersConfig.default_auto_field</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.apps.UsersConfig.name"><code class="docutils literal notranslate"><span class="pre">UsersConfig.name</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.apps.UsersConfig.ready"><code class="docutils literal notranslate"><span class="pre">UsersConfig.ready()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="users.html#module-users.models">users.models module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="users.html#users.models.User"><code class="docutils literal notranslate"><span class="pre">User</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.DoesNotExist"><code class="docutils literal notranslate"><span class="pre">User.DoesNotExist</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.MultipleObjectsReturned"><code class="docutils literal notranslate"><span class="pre">User.MultipleObjectsReturned</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.NotUpdated"><code class="docutils literal notranslate"><span class="pre">User.NotUpdated</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.ROLE_CHOICES"><code class="docutils literal notranslate"><span class="pre">User.ROLE_CHOICES</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.date_joined"><code class="docutils literal notranslate"><span class="pre">User.date_joined</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.editor_publishers"><code class="docutils literal notranslate"><span class="pre">User.editor_publishers</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.email"><code class="docutils literal notranslate"><span class="pre">User.email</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.first_name"><code class="docutils literal notranslate"><span class="pre">User.first_name</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.get_next_by_date_joined"><code class="docutils literal notranslate"><span class="pre">User.get_next_by_date_joined()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.get_previous_by_date_joined"><code class="docutils literal notranslate"><span class="pre">User.get_previous_by_date_joined()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.get_role_display"><code class="docutils literal notranslate"><span class="pre">User.get_role_display()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.groups"><code class="docutils literal notranslate"><span class="pre">User.groups</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.id"><code class="docutils literal notranslate"><span class="pre">User.id</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.is_active"><code class="docutils literal notranslate"><span class="pre">User.is_active</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.is_staff"><code class="docutils literal notranslate"><span class="pre">User.is_staff</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.is_superuser"><code class="docutils literal notranslate"><span class="pre">User.is_superuser</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.journalist_profile"><code class="docutils literal notranslate"><span class="pre">User.journalist_profile</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.journalist_publishers"><code class="docutils literal notranslate"><span class="pre">User.journalist_publishers</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.last_login"><code class="docutils literal notranslate"><span class="pre">User.last_login</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.last_name"><code class="docutils literal notranslate"><span class="pre">User.last_name</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.logentry_set"><code class="docutils literal notranslate"><span class="pre">User.logentry_set</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.password"><code class="docutils literal notranslate"><span class="pre">User.password</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.role"><code class="docutils literal notranslate"><span class="pre">User.role</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.save"><code class="docutils literal notranslate"><span class="pre">User.save()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.subscribed_journalists"><code class="docutils literal notranslate"><span class="pre">User.subscribed_journalists</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.subscribed_publishers"><code class="docutils literal notranslate"><span class="pre">User.subscribed_publishers</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.subscription_set"><code class="docutils literal notranslate"><span class="pre">User.subscription_set</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.user_permissions"><code class="docutils literal notranslate"><span class="pre">User.user_permissions</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="users.html#users.models.User.username"><code class="docutils literal notranslate"><span class="pre">User.username</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="users.html#module-users.signals">users.signals module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="users.html#users.signals.assign_user_group"><code class="docutils literal notranslate"><span class="pre">assign_user_group()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="users.html#module-users.tests">users.tests module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="users.html#module-users.views">users.views module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="users.html#users.views.signup"><code class="docutils literal notranslate"><span class="pre">signup()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="users.html#module-users">Module contents</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="index.html" class="btn btn-neutral float-left" title="Django News App documentation" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="api.html" class="btn btn-neutral float-right" title="api package" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, Eliah.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

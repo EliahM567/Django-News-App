@@ -87,12 +87,8 @@ WSGI_APPLICATION = 'news_app.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.mysql',  # MariaDB uses MySQL backend
-        'NAME': 'news_db',                     # Database name
-        'USER': 'news_user',                   # MariaDB username
-        'PASSWORD': 'Newsapp548',              # Password
-        'HOST': '127.0.0.1',                   # Localhost
-        'PORT': '3306',                        # Default MariaDB port
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
 
