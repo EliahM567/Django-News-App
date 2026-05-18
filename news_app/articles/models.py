@@ -21,6 +21,11 @@ class Journalist(models.Model):
     
 
 class Article(models.Model):
+    '''
+        Model for articles.
+        Includes title, content, author,
+        publisher, approved and created at.
+    '''
     title = models.CharField(max_length=255)
     content = models.TextField()
 
@@ -56,6 +61,11 @@ class Article(models.Model):
     
 
 class Newsletter(models.Model):
+    '''
+        Model for newsletters.
+        Includes title, description, author,
+        articles and created at.
+    '''
     title = models.CharField(max_length=255)
     description = models.TextField()
 
