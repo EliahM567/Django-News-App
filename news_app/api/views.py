@@ -36,6 +36,10 @@ class JournalistViewSet(viewsets.ModelViewSet):
 
 
 class ArticleViewSet(viewsets.ModelViewSet):
+    """
+        API endpoints for managing articles.
+        Supports create, update, delete, and approval actions.
+    """
     queryset = Article.objects.all()
     serializer_class = ArticleSerializer
     permission_classes = [IsAuthenticated]
@@ -118,6 +122,10 @@ class ArticleViewSet(viewsets.ModelViewSet):
         
 
 class NewsletterViewSet(viewsets.ModelViewSet):
+    '''
+        API endpoints for managing newsletters.
+        Supports create, update and delete.
+    '''
     queryset = Newsletter.objects.all()
     serializer_class = NewsletterSerializer
     permission_classes = [IsAuthenticated]
