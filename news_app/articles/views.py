@@ -210,6 +210,10 @@ def pending_articles(request):
 @login_required
 @user_passes_test(is_editor)
 def approve_article(request, article_id):
+    '''
+        Approves an article submitted by a journalist.
+        Only editors are allowed to approve articles.
+    '''
     article = get_object_or_404(Article, id=article_id)
 
     article.approved = True
@@ -221,6 +225,10 @@ def approve_article(request, article_id):
 # Editors can view all articles and edit or delete them
 @login_required
 def all_articles(request):
+    '''
+        Editors view all created articles and
+        will be able to edit/delete them.
+    '''
 
     if request.user.role != "editor":
         raise PermissionDenied("Only editors can access this page")
@@ -239,6 +247,11 @@ def all_articles(request):
 # Create a newsletter
 @login_required
 def create_newsletter(request):
+    '''
+        Journalists are able to create a newsletter,
+        add a title and description and add articles
+        to the newsletter.
+    '''
     if request.user.role != "journalist":
         raise PermissionDenied("Only journalists can create newsletters")
 
@@ -309,6 +322,11 @@ def my_newsletters(request):
 # Editors and journalists (if they own it) can edit newsletters
 @login_required
 def edit_newsletter(request, newsletter_id):
+    '''
+        Allows the editing of a newsletter.
+        Editors can edit any newsletter, 
+        Journalists can edit their own newsletters.
+    '''
 
     newsletter = get_object_or_404(
         Newsletter.objects.select_related("author__user"),
